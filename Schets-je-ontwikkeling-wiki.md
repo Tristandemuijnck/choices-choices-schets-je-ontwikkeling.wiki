@@ -9,3 +9,7 @@
 # Tijdlijn
 
 <img src="https://github.com/Tristandemuijnck/choices-choices-schets-je-ontwikkeling/assets/43402897/860c046f-c0d1-4beb-90fb-9709530a8487" width=600>
+
+# Praatplaat
+<img src="https://github.com/Tristandemuijnck/choices-choices-schets-je-ontwikkeling/assets/43402897/339be8c4-95ea-413b-8871-ce42af44a5d9" width=600>
+
